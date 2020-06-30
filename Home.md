@@ -5,3 +5,4 @@ ToDo
 - i18n is needed
 - Possibility to add credentials to use a commercial translation service
 - Implementation of whatsapp translation service
+- Ask the google api about available languages
