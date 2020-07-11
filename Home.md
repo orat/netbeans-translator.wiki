@@ -10,3 +10,5 @@ ToDo
 - Possibility to add credentials to use a commercial translation service
 - Implementation of whatsapp translation service
 - Ask the google api about available languages
+
+The idea to reimplement the plugin comes from Roland Meier who ask me for help because the original plugin does not work any more in Apache Netbeans 12. Also a thanks to Geertjan who encourages me to re-implement his old plugin because this source was gone.
