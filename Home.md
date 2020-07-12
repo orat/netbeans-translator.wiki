@@ -10,4 +10,4 @@ ToDo
 - Implementation of whatsapp translation service
 - Ask the google api about available languages
 
-The idea to re-implement the plugin comes from Roland Meier, who asks me for help because the original plugin does not work any more in Apache Netbeans 12. Also a thanks to Geertjan Wielenga, who encourages me to rewrite his original plugin.
+The idea to rewrite the plugin comes from Roland Meier [Medialekt](https://medialekt.de/de/it-hardware-software), who asks me for help because the original plugin does not work any more in Apache Netbeans 12. Also a thanks to Geertjan Wielenga, who encourages me to rewrite his original plugin.
